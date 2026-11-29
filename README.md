@@ -71,6 +71,9 @@
 - [Videogrep](https://lav.io/projects/videogrep/) - Make supercuts by searching video transcripts and stitching matching clips together.
 - [Tangle](https://worrydream.com/Tangle/) - A JavaScript library for writing explanations with values readers can change directly in the text.
 - [Nutshell](https://ncase.me/nutshell/) - Add inline explanations that readers can expand without leaving the page.
+- [J-Card Creator](https://tapes.yilmazk.com/) - Design cassette case inserts with album artwork and track listings, then export or print them.
+- [Glyph Drawing Club](https://glyphdrawing.club/) - Paint typographic glyphs onto a grid to make lettering, patterns, and illustrations.
+- [Edit.tf](https://edit.tf/) - Create and edit retro teletext pages in your browser.
 
 ## Blogs & Magazines
 
@@ -167,6 +170,7 @@
 - [Run Your Own Social](https://runyourown.social/) - Darius Kazemi’s guide to hosting and governing a small social network for friends.
 - [Scrapism](https://scrapism.lav.io/) - Sam Lavigne’s methodology for using web scraping as an artistic and critical practice.
 - [RetroShare](https://retroshare.cc/) - A decentralized friend-to-friend network for chat, forums, and file sharing.
+- [Glamorous Toolkit](https://gtoolkit.com/) - A development environment for building custom views and tools around the code and data you’re exploring.
 
 
 ## WTF?
@@ -189,3 +193,6 @@
 - [VOLE.wtf](https://vole.wtf/) - A collection of oddities working toward a dafter internet.
 - [FakeUpdate.net](https://fakeupdate.net/) - Put a fake operating system update screen in your browser.
 - [Zoom Escaper](https://lav.io/projects/zoom-escaper/) - Sabotage your own call audio with echoes, barking, and other excuses to leave.
+- [The Death Generator](https://deathgenerator.com/#gallery) - Put your own dialogue into scenes from classic video games.
+- [Error Message Generator](https://www.kirsle.net/errorgen) - Make fake Windows error dialogs with custom text, icons, and buttons.
+- [Undertale Text Box Generator](https://www.demirramon.com/generators/undertale_text_box_generator) - Make Undertale-style dialogue boxes with custom text and character portraits.

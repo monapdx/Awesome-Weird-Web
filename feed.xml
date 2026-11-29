@@ -6,6 +6,62 @@
     <description>New links from Awesome Weird Web.</description>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Awesome-Weird-Web/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Glamorous Toolkit</title>
+      <link>https://gtoolkit.com/</link>
+      <guid isPermaLink="true">https://gtoolkit.com/</guid>
+      <description>A development environment for building custom views and tools around the code and data you’re exploring.</description>
+      <category>Systems</category>
+      <pubDate>Sun, 29 Nov 2026 13:26:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Death Generator</title>
+      <link>https://deathgenerator.com/#gallery</link>
+      <guid isPermaLink="true">https://deathgenerator.com/#gallery</guid>
+      <description>Put your own dialogue into scenes from classic video games.</description>
+      <category>WTF?</category>
+      <pubDate>Sun, 29 Nov 2026 13:26:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>Error Message Generator</title>
+      <link>https://www.kirsle.net/errorgen</link>
+      <guid isPermaLink="true">https://www.kirsle.net/errorgen</guid>
+      <description>Make fake Windows error dialogs with custom text, icons, and buttons.</description>
+      <category>WTF?</category>
+      <pubDate>Sun, 29 Nov 2026 13:26:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>Undertale Text Box Generator</title>
+      <link>https://www.demirramon.com/generators/undertale_text_box_generator</link>
+      <guid isPermaLink="true">https://www.demirramon.com/generators/undertale_text_box_generator</guid>
+      <description>Make Undertale-style dialogue boxes with custom text and character portraits.</description>
+      <category>WTF?</category>
+      <pubDate>Sun, 29 Nov 2026 13:26:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>J-Card Creator</title>
+      <link>https://tapes.yilmazk.com/</link>
+      <guid isPermaLink="true">https://tapes.yilmazk.com/</guid>
+      <description>Design cassette case inserts with album artwork and track listings, then export or print them.</description>
+      <category>Tools</category>
+      <pubDate>Sun, 29 Nov 2026 13:26:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>Glyph Drawing Club</title>
+      <link>https://glyphdrawing.club/</link>
+      <guid isPermaLink="true">https://glyphdrawing.club/</guid>
+      <description>Paint typographic glyphs onto a grid to make lettering, patterns, and illustrations.</description>
+      <category>Tools</category>
+      <pubDate>Sun, 29 Nov 2026 13:26:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>Edit.tf</title>
+      <link>https://edit.tf/</link>
+      <guid isPermaLink="true">https://edit.tf/</guid>
+      <description>Create and edit retro teletext pages in your browser.</description>
+      <category>Tools</category>
+      <pubDate>Sun, 29 Nov 2026 13:26:14 GMT</pubDate>
+    </item>
+    <item>
       <title>Fraidycat</title>
       <link>https://fraidyc.at/</link>
       <guid isPermaLink="true">https://fraidyc.at/</guid>
