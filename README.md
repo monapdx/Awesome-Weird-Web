@@ -74,6 +74,12 @@
 - [J-Card Creator](https://tapes.yilmazk.com/) - Design cassette case inserts with album artwork and track listings, then export or print them.
 - [Glyph Drawing Club](https://glyphdrawing.club/) - Paint typographic glyphs onto a grid to make lettering, patterns, and illustrations.
 - [Edit.tf](https://edit.tf/) - Create and edit retro teletext pages in your browser.
+- [Scunthorpe Sans](https://vole.wtf/scunthorpe-sans/) - A downloadable font that uses ligatures to censor swear words as you type.
+- [GLITCH LOOPER](https://glitch.kagw.net/) - Turn still images into looping glitches with VHS effects, datamoshing, and JPEG or PNG databending.
+- [FFmpeg Explorer](https://ffmpeg.lav.io/) - Wire FFmpeg filters together in a node editor, preview the result, and copy the generated command.
+- [Sparks](https://tools.aftertheflood.com/sparks/) - An OpenType font that turns number sequences into tiny inline charts.
+- [SpectroTrace](https://www.spectrotrace.org/) - Convert an image into audio that reveals the original picture in a spectrogram.
+- [Vitro Databend](https://www.vitromedialab.com/suite/vitro-databend/) - Glitch images by running them through your browser’s audio engine.
 
 ## Blogs & Magazines
 
@@ -144,6 +150,8 @@
 - [Widthipedia](https://vole.wtf/widthipedia/) - Resize your browser to reveal a different Wikipedia article.
 - [One Million Checkboxes](https://onemillioncheckboxes.com/) - A million shared checkboxes that anyone can check or uncheck in real time.
 - [2023 r/place Atlas](https://2023.place-atlas.stefanocoding.me/#//0/0/1) - Explore an annotated map of the artwork on Reddit’s 2023 collaborative pixel canvas.
+- [OpenGeofiction](https://opengeofiction.net/#map=2/0.0/0.0) - Explore a fictional planet mapped collaboratively using OpenStreetMap software.
+- [Draw Your Own Straight Line on the Globe](https://science.coru.cc/en/draw-your-own-straight-line-on-the-globe/) - Pick a starting point and heading to see how far you can sail or walk without turning.
 
 ## Systems
 
@@ -196,3 +204,4 @@
 - [The Death Generator](https://deathgenerator.com/#gallery) - Put your own dialogue into scenes from classic video games.
 - [Error Message Generator](https://www.kirsle.net/errorgen) - Make fake Windows error dialogs with custom text, icons, and buttons.
 - [Undertale Text Box Generator](https://www.demirramon.com/generators/undertale_text_box_generator) - Make Undertale-style dialogue boxes with custom text and character portraits.
+- [Earth Sandwich](https://earth-sandwich.com/rules/) - The International Sandwich Authority’s official rules for putting two slices of bread on opposite sides of the planet.
