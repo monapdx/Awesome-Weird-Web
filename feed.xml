@@ -6,6 +6,78 @@
     <description>New links from Awesome Weird Web.</description>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Awesome-Weird-Web/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Scunthorpe Sans</title>
+      <link>https://vole.wtf/scunthorpe-sans/</link>
+      <guid isPermaLink="true">https://vole.wtf/scunthorpe-sans/</guid>
+      <description>A downloadable font that uses ligatures to censor swear words as you type.</description>
+      <category>Tools</category>
+      <pubDate>Sun, 29 Nov 2026 18:57:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>GLITCH LOOPER</title>
+      <link>https://glitch.kagw.net/</link>
+      <guid isPermaLink="true">https://glitch.kagw.net/</guid>
+      <description>Turn still images into looping glitches with VHS effects, datamoshing, and JPEG or PNG databending.</description>
+      <category>Tools</category>
+      <pubDate>Sun, 29 Nov 2026 18:57:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>FFmpeg Explorer</title>
+      <link>https://ffmpeg.lav.io/</link>
+      <guid isPermaLink="true">https://ffmpeg.lav.io/</guid>
+      <description>Wire FFmpeg filters together in a node editor, preview the result, and copy the generated command.</description>
+      <category>Tools</category>
+      <pubDate>Sun, 29 Nov 2026 18:57:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>Sparks</title>
+      <link>https://tools.aftertheflood.com/sparks/</link>
+      <guid isPermaLink="true">https://tools.aftertheflood.com/sparks/</guid>
+      <description>An OpenType font that turns number sequences into tiny inline charts.</description>
+      <category>Tools</category>
+      <pubDate>Sun, 29 Nov 2026 18:57:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>SpectroTrace</title>
+      <link>https://www.spectrotrace.org/</link>
+      <guid isPermaLink="true">https://www.spectrotrace.org/</guid>
+      <description>Convert an image into audio that reveals the original picture in a spectrogram.</description>
+      <category>Tools</category>
+      <pubDate>Sun, 29 Nov 2026 18:57:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>Vitro Databend</title>
+      <link>https://www.vitromedialab.com/suite/vitro-databend/</link>
+      <guid isPermaLink="true">https://www.vitromedialab.com/suite/vitro-databend/</guid>
+      <description>Glitch images by running them through your browser’s audio engine.</description>
+      <category>Tools</category>
+      <pubDate>Sun, 29 Nov 2026 18:57:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>OpenGeofiction</title>
+      <link>https://opengeofiction.net/#map=2/0.0/0.0</link>
+      <guid isPermaLink="true">https://opengeofiction.net/#map=2/0.0/0.0</guid>
+      <description>Explore a fictional planet mapped collaboratively using OpenStreetMap software.</description>
+      <category>Experimental</category>
+      <pubDate>Sun, 29 Nov 2026 18:57:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>Draw Your Own Straight Line on the Globe</title>
+      <link>https://science.coru.cc/en/draw-your-own-straight-line-on-the-globe/</link>
+      <guid isPermaLink="true">https://science.coru.cc/en/draw-your-own-straight-line-on-the-globe/</guid>
+      <description>Pick a starting point and heading to see how far you can sail or walk without turning.</description>
+      <category>Experimental</category>
+      <pubDate>Sun, 29 Nov 2026 18:57:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>Earth Sandwich</title>
+      <link>https://earth-sandwich.com/rules/</link>
+      <guid isPermaLink="true">https://earth-sandwich.com/rules/</guid>
+      <description>The International Sandwich Authority’s official rules for putting two slices of bread on opposite sides of the planet.</description>
+      <category>WTF?</category>
+      <pubDate>Sun, 29 Nov 2026 18:57:40 GMT</pubDate>
+    </item>
+    <item>
       <title>J-Card Creator</title>
       <link>https://tapes.yilmazk.com/</link>
       <guid isPermaLink="true">https://tapes.yilmazk.com/</guid>
