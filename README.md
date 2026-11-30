@@ -108,6 +108,11 @@
 - [TextDraft](https://thehtml.review/03/weaving-web/) - An HTML Review piece that turns typed words into weaving patterns.
 - [Establishing secure connection...](https://thehtml.review/03/establishing-secure-connection/) - Generate a poem from fragments of Craigslist missed connections.
 - [falseFriends.cpp](https://thehtml.review/03/false-friends/) - A branching essay that plays with deceptively similar English and Italian words.
+- [Reading Machines](https://tdingsun.github.io/reading-machines/) - A publishing platform that turns texts into websites designed for nonlinear reading.
+- [Midst](https://midst.press/) - A poetry journal that lets you replay each poem’s composition from blank page to final draft.
+- [Game Poems](https://www.gamepoems.com/) - A playable literary magazine that explores poetry through short video games.
+- [ORAL.pub](https://oral.pub/) - A publication of web-native works where the way you interact with each site is part of its meaning.
+- [Crawlspace](https://crawlspace.cool/) - A web-native literary publication that explores what websites can do as a medium for writing.
 
 
 ## Experimental
