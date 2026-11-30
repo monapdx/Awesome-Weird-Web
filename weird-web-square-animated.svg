@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Awesome Weird Web</title>
+  <style>
+    .cursor { animation: click 4s ease-in-out infinite; }
+    .popup { animation: popup 4s ease-in-out infinite; }
+    @keyframes click {
+      0%, 34%, 74%, 100% { transform: translate(0, 0); }
+      46%, 58% { transform: translate(-9px, -10px); }
+      51% { transform: translate(-5px, -5px); }
+    }
+    @keyframes popup {
+      0%, 48%, 93%, 100% { opacity: 0; }
+      55%, 81% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .popup { animation: none; }
+    }
+  </style>
+
+  <defs>
+    <g id="wordmark" text-anchor="middle" font-family="Arial Black, DejaVu Sans, sans-serif" font-weight="900" font-style="italic">
+      <text x="251" y="265" font-size="112" textLength="354" lengthAdjust="spacingAndGlyphs">WEIRD</text>
+      <text x="251" y="380" font-size="124" textLength="290" lengthAdjust="spacingAndGlyphs">WEB</text>
+    </g>
+    <g id="mini-window" stroke="#100e14" stroke-width="3">
+      <rect width="108" height="78" rx="8" fill="#fbf6ee"></rect>
+      <path d="M0 19V8a8 8 0 0 1 8-8h92a8 8 0 0 1 8 8v11Z" fill="#e6a0fa"></path>
+      <circle cx="12" cy="10" r="3.5" fill="#ff3292"></circle>
+      <circle cx="24" cy="10" r="3.5" fill="#fbf6ee"></circle>
+      <circle cx="36" cy="10" r="3.5" fill="#1048ff"></circle>
+    </g>
+  </defs>
+
+  <rect width="512" height="512" fill="#fbf6ee"></rect>
+  <rect x="57" y="54" width="408" height="391" rx="29" fill="#100e14"></rect>
+  <rect x="47" y="44" width="408" height="391" rx="29" fill="#fbf6ee" stroke="#100e14" stroke-width="5"></rect>
+  <path d="M47 96V73a29 29 0 0 1 29-29h350a29 29 0 0 1 29 29v23Z" fill="#e6a0fa" stroke="#100e14" stroke-width="5"></path>
+
+  <g stroke="#100e14" stroke-width="3.5">
+    <circle cx="80" cy="70" r="11" fill="#ff3292"></circle>
+    <circle cx="112" cy="70" r="11" fill="#fbf6ee"></circle>
+    <circle cx="144" cy="70" r="11" fill="#1048ff"></circle>
+    <rect x="291" y="60" width="140" height="20" rx="10" fill="#fbf6ee"></rect>
+  </g>
+
+  <path d="M70 133h39m284 0h39" stroke="#100e14" stroke-width="4"></path>
+  <text x="251" y="149" text-anchor="middle" fill="#100e14" font-family="Arial Black, DejaVu Sans, sans-serif" font-weight="900" font-style="italic" font-size="43" textLength="270" lengthAdjust="spacingAndGlyphs">AWESOME</text>
+  <use href="#wordmark" transform="translate(8 11)" fill="#100e14" stroke="#100e14" stroke-width="7" stroke-linejoin="round"></use>
+  <use href="#wordmark" fill="#ff3292" stroke="#100e14" stroke-width="5" stroke-linejoin="round" paint-order="stroke fill"></use>
+
+  <rect x="41" y="386" width="108" height="78" rx="8" fill="#100e14"></rect>
+  <use href="#mini-window" x="35" y="380"></use>
+  <use href="#mini-window" transform="translate(46 406) scale(.78 .56)"></use>
+  <g class="popup" opacity="0">
+    <use href="#mini-window" transform="translate(56 423) scale(.58 .31)"></use>
+  </g>
+
+  <g class="cursor">
+    <path d="m380 376 78 59-33 4 17 30-17 10-17-30-22 20Z" fill="#100e14" stroke="#100e14" stroke-width="6" stroke-linejoin="round" transform="translate(5 5)"></path>
+    <path d="m380 376 78 59-33 4 17 30-17 10-17-30-22 20Z" fill="#fbf6ee" stroke="#100e14" stroke-width="6" stroke-linejoin="round"></path>
+  </g>
+</svg>
