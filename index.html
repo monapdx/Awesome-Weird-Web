@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weird Web Stumble</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; height: 100vh; height: 100dvh; display: grid; grid-template-rows: auto minmax(0, 1fr); background: #181820; }
+  header {
+    display: grid;
+    place-items: center;
+    padding: 12px 16px;
+    border-bottom: 1px solid #46424f;
+    background: linear-gradient(180deg, #393641 0%, #292631 49%, #211f29 50%, #191720 100%);
+    box-shadow: inset 0 1px rgb(255 255 255 / 15%);
+  }
+  button {
+    min-height: 42px;
+    padding: 8px 26px;
+    border: 1px solid #ffc5a8;
+    border-radius: 999px;
+    background: linear-gradient(180deg, #ffe4d3 0%, #ffc4a7 49%, #ffaf8a 50%, #f18a64 100%);
+    box-shadow: inset 0 1px rgb(255 255 255 / 65%), 0 3px 8px rgb(0 0 0 / 40%);
+    color: #2b1920;
+    font: 700 15px/1.2 system-ui, sans-serif;
+    cursor: pointer;
+  }
+  button:hover { filter: brightness(1.08); }
+  button:active {
+    transform: translateY(1px);
+    box-shadow: inset 0 1px 3px rgb(80 30 20 / 25%), 0 1px 3px rgb(0 0 0 / 30%);
+  }
+  button:focus-visible { outline: 2px solid white; outline-offset: 3px; }
+  iframe { display: block; width: 100%; height: 100%; border: 0; }
+</style>
+</head>
+<body>
+<header><button type="button" id="stumble">↗ Discover</button></header>
+<iframe id="site" title="Discovered website" sandbox="allow-scripts allow-same-origin allow-forms"></iframe>
+<script>
+  // Paste the HTTPS URLs you have confirmed can run in this iframe.
+  const approvedSites = [
+    "https://tdingsun.github.io/reading-machines/",
+    "https://midst.press/",
+    "https://crawlspace.cool/",
+    "https://ffmpeg.lav.io/",
+    "https://tapes.yilmazk.com/",
+    "https://glyphdrawing.club/",
+    "https://edit.tf/",
+    "https://gtoolkit.com/",
+    "https://eieio.games/blog/the-secret-inside-one-million-checkboxes/",
+    "https://lav.io/projects/zoom-escaper/",
+    "https://ncase.me/nutshell/",
+    "https://notes.hyperlink.academy/note/small-scale-social",
+    "https://potato.cheap/",
+    "https://scrapism.lav.io/",
+    "https://yesterweb.org/",
+    "https://runyourown.social/",
+    "https://alt-text-as-poetry.net/",
+    "https://www.kickscondor.com/directory-uprising/",
+    "https://handmade-web.net/library.html",
+    "https://websitesite.xyz/",
+    "https://viewsource.info/",
+    "https://smallweb.cc/?r=8a33",
+    "https://valuesbased.software/",
+    "https://poetical.day/",
+    "https://diagram.website/",
+    "https://coem-lang.org/",
+    "https://gwern.net/utext",
+    "https://www.thealmostarchive.com/",
+    "https://ichi.city/",
+    "https://taperzine.org/",
+    "https://superbad.com/",
+    "https://localhost.starstar.website/",
+    "https://www.halfbakery.com/",
+    "https://orteil.dashnet.org/nested",
+    "https://userinyerface.com/",
+    "https://www.emotiontypology.com/",
+    "https://beautifultrouble.org/toolbox/",
+    "https://communityrule.info/",
+    "https://flowchart.fun/",
+    "https://tinytools.directory/",
+    "https://explainle.org/",
+    "https://mizzi.com/snaptiles/",
+    "https://userrights.contemporary-home-computing.org/",
+    "https://interfacecritique.net/",
+    "https://contemporary-home-computing.org/turing-complete-user/",
+    "https://hypervault.github.io/",
+    "https://feather.wiki/",
+    "https://ncase.me/crowds/",
+    "https://ncase.me/anxiety/",
+    "https://ncase.me/polygons/",
+    "https://ncase.me/trust/",
+    "https://neo-brutalism-react-docs.vercel.app/",
+    "https://indiewebify.me/",
+    "https://neobrutalism.com/",
+    "https://nekoweb.org/",
+    "https://kuroi.com.br/",
+    "https://www.praxislive.org/",
+    "https://bitsy.org/",
+    "https://www.brutxui.site/docs/components",
+    "https://www.neobrutalism.dev/docs/navigation-menu",
+    "https://www.uilora.com/",
+    "https://www.rangen.co.uk/chars/chargens.php",
+    "https://springhole.net/writing_roleplaying_randomators/characterdetailgens.htm",
+    "https://csos.constraint.systems/",
+    "https://has.studio/",
+    "https://neubrutalism.com/",
+    "https://zinesforever.com/",
+    "https://semantic-link.com/",
+    "https://imgvector.com/",
+    "https://wordassociations.net/en",
+    "https://retrojournal.renatojobal.com/",
+    "https://viliusle.github.io/miniPaint/",
+    "https://zine.cafe/",
+    "https://www.doesthedogdie.com/",
+    "https://en.inkei.net/",
+    "https://backgroundchecks.org/justdeleteme/",
+    "https://htmlzine.club/index.html",
+    "https://retroshare.cc/",
+    "https://heyzine.com/",
+    "https://www.neobrutalism.dev/templates",
+    "https://brutalistwebsites.com/",
+    "https://neo-brutalism-ui-library.vercel.app/",
+    "https://astro.build/themes/details/neobrutalist/",
+    "https://www.lesswrong.com/",
+    "https://openpsychometrics.org/",
+    "https://journal.miso.town/",
+    "https://512kb.club/",
+    "https://indieweb.org/",
+    "https://www.readmecodegen.com/file-tree/github-file-tree-visualizer",
+    "https://thehistoryoftheweb.com/timeline/",
+    "https://www.onlybansgame.com/v3/v3.1.html",
+    "https://localghost.dev/blog/building-a-website-like-it-s-1999-in-2022/",
+    "https://googlefeud.com/",
+    "https://creatability.withgoogle.com/word-synth/",
+    "https://glow-name.com/",
+    "https://www.humansexmap.com/",
+    "https://www.mydiscprofile.com/en-us/free-personality-test.php",
+    "https://wordcraft.builderhq.xyz/editor",
+    "https://slicksentence.com/",
+    "https://www.wordamid.com/game",
+    "https://anoun.online/",
+    "https://twinonyms.vercel.app/",
+    "https://www.wordballs.com/",
+    "https://wordpivot.com/",
+    "https://moderatormayhem.engine.is/",
+    "https://chatmock.xyz/",
+    "https://wikipedia.luk.ke/",
+    "https://programs.clearerthinking.org/personality-test.html",
+    "https://imsdb.com/",
+    "https://www.slow-journalism.com/filter/infographics",
+    "https://skribbl.io/",
+    "https://relatedwords.io/",
+    "https://www.getbadnews.com/en/intro",
+    "https://waitbutwhy.com/whatsourproblem",
+    "https://www.humanbraincloud.com/",
+    "https://funny-farm.appspot.com/game/farm",
+    "https://pudding.cool/games/words-against-strangers/",
+    "https://bdsmtest.org/r/42skKP8K",
+    "https://cantunsee.space/",
+    "https://weekly.hatnote.com/",
+    "https://pudding.cool/2018/08/wiki-death/",
+    "https://www.gapminder.org/",
+    "https://vole.wtf/",
+    "https://semantle.com/",
+    "https://crushcapitalism.neocities.org/",
+    "https://justforfun.io/",
+    "https://crosswords.brightsprout.com/crossword-puzzle-maker",
+    "https://openpsychometrics.org/tests/characters/",
+  ];
+
+  // Local examples are used only while the approved list is empty.
+  const demos = [
+    { title: "Department of Unclaimed Shadows", color: "#292240", mark: "◐" },
+    { title: "The Bureau of Misplaced Hours", color: "#1a4542", mark: "✳" },
+    { title: "Museum of Almost Circles", color: "#542d39", mark: "◌" },
+  ];
+  const destinations = [...new Set(approvedSites)].map(url => ({ url }));
+  const sites = destinations.length ? destinations : demos;
+  const frame = document.querySelector("#site");
+  let remaining = [];
+  let current;
+
+  function stumble() {
+    if (!remaining.length) {
+      remaining = [...sites];
+      for (let index = remaining.length - 1; index > 0; index--) {
+        const other = Math.floor(Math.random() * (index + 1));
+        [remaining[index], remaining[other]] = [remaining[other], remaining[index]];
+      }
+      if (remaining.length > 1 && remaining.at(-1) === current) {
+        [remaining[0], remaining[remaining.length - 1]] =
+          [remaining[remaining.length - 1], remaining[0]];
+      }
+    }
+
+    current = remaining.pop();
+    if (current.url) {
+      frame.src = current.url;
+      return;
+    }
+
+    frame.srcdoc = `<!doctype html><html lang="en"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${current.title}</title>
+    <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:${current.color};color:#fff4e9;text-align:center;font:20px Georgia,serif}main{padding:1rem}span{font-size:4rem}h1{font-size:clamp(2rem,7vw,4rem);margin:.2em 0}p{font:13px system-ui,sans-serif}</style>
+    <main><span aria-hidden="true">${current.mark}</span><h1>${current.title}</h1><p>Built-in demo</p></main></html>`;
+  }
+
+  document.querySelector("#stumble").addEventListener("click", stumble);
+  stumble();
+</script>
+</body>
+</html>
