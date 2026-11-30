@@ -6,6 +6,46 @@
     <description>New links from Awesome Weird Web.</description>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Awesome-Weird-Web/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Reading Machines</title>
+      <link>https://tdingsun.github.io/reading-machines/</link>
+      <guid isPermaLink="true">https://tdingsun.github.io/reading-machines/</guid>
+      <description>A publishing platform that turns texts into websites designed for nonlinear reading.</description>
+      <category>Blogs &amp; Magazines</category>
+      <pubDate>Mon, 30 Nov 2026 03:33:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>Midst</title>
+      <link>https://midst.press/</link>
+      <guid isPermaLink="true">https://midst.press/</guid>
+      <description>A poetry journal that lets you replay each poem’s composition from blank page to final draft.</description>
+      <category>Blogs &amp; Magazines</category>
+      <pubDate>Mon, 30 Nov 2026 03:33:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>Game Poems</title>
+      <link>https://www.gamepoems.com/</link>
+      <guid isPermaLink="true">https://www.gamepoems.com/</guid>
+      <description>A playable literary magazine that explores poetry through short video games.</description>
+      <category>Blogs &amp; Magazines</category>
+      <pubDate>Mon, 30 Nov 2026 03:33:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>ORAL.pub</title>
+      <link>https://oral.pub/</link>
+      <guid isPermaLink="true">https://oral.pub/</guid>
+      <description>A publication of web-native works where the way you interact with each site is part of its meaning.</description>
+      <category>Blogs &amp; Magazines</category>
+      <pubDate>Mon, 30 Nov 2026 03:33:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>Crawlspace</title>
+      <link>https://crawlspace.cool/</link>
+      <guid isPermaLink="true">https://crawlspace.cool/</guid>
+      <description>A web-native literary publication that explores what websites can do as a medium for writing.</description>
+      <category>Blogs &amp; Magazines</category>
+      <pubDate>Mon, 30 Nov 2026 03:33:22 GMT</pubDate>
+    </item>
+    <item>
       <title>Scunthorpe Sans</title>
       <link>https://vole.wtf/scunthorpe-sans/</link>
       <guid isPermaLink="true">https://vole.wtf/scunthorpe-sans/</guid>
