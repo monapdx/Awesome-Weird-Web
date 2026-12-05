@@ -1,0 +1,38 @@
+name: Submit Site
+description: Suggest a site for Awesome Weird Web.
+body:
+  - type: input
+    id: site-title
+    attributes:
+      label: Title
+      placeholder: Website name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      placeholder: https://example.com/
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - "Communities"
+        - "Tools"
+        - "Blogs & Magazines"
+        - "Experimental"
+        - "Systems"
+        - "WTF?"
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: Description
+      description: Describe the site in 12 words or fewer.
+      placeholder: A short description of what makes the site interesting.
+    validations:
+      required: true
