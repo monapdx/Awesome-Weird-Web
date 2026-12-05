@@ -6,6 +6,22 @@
     <description>New links from Awesome Weird Web.</description>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Awesome-Weird-Web/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Pattern Kitchen</title>
+      <link>https://pattern.kitchen/</link>
+      <guid isPermaLink="true">https://pattern.kitchen/</guid>
+      <description>A curated collection of pattern languages spanning design, creativity, learning, software, and social organization.</description>
+      <category>Systems</category>
+      <pubDate>Sat, 05 Dec 2026 06:19:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>Patternverse</title>
+      <link>https://www.patternverse.org/library</link>
+      <guid isPermaLink="true">https://www.patternverse.org/library</guid>
+      <description>A searchable library of reusable patterns for thinking, creating, learning, and working.</description>
+      <category>Systems</category>
+      <pubDate>Sat, 05 Dec 2026 06:19:40 GMT</pubDate>
+    </item>
+    <item>
       <title>Inform 7</title>
       <link>https://ganelson.github.io/inform-website/</link>
       <guid isPermaLink="true">https://ganelson.github.io/inform-website/</guid>
