@@ -214,7 +214,6 @@
 - [Scrapism](https://scrapism.lav.io/) - Sam Lavigne’s methodology for using web scraping as an artistic and critical practice.
 - [RetroShare](https://retroshare.cc/) - A decentralized friend-to-friend network for chat, forums, and file sharing.
 - [Glamorous Toolkit](https://gtoolkit.com/) - A development environment for building custom views and tools around the code and data you’re exploring.
-
 - [Inform 7](https://ganelson.github.io/inform-website/) - A natural-language programming system for creating interactive fiction.
 - [Pollen](https://docs.racket-lang.org/pollen/index.html) - A programmable publishing system that treats digital books as software.
 - [LOOPY](https://ncase.me/loopy/) - Draw and simulate systems to explore feedback loops and complex behavior.
