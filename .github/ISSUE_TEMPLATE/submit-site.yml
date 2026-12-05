@@ -1,4 +1,4 @@
-name: Submit Site
+name: ✨ Submit Site
 description: Suggest a site for Awesome Weird Web.
 body:
   - type: input
