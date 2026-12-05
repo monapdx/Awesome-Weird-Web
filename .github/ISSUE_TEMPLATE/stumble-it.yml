@@ -1,0 +1,48 @@
+name: Stumble It!
+description: Nominate an existing Awesome Weird Web entry for the Stumble browser.
+body:
+  - type: input
+    id: site-title
+    attributes:
+      label: Title
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - "Communities"
+        - "Tools"
+        - "Blogs & Magazines"
+        - "Experimental"
+        - "Systems"
+        - "WTF?"
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: Description
+      description: Copy the exact description from README.md.
+    validations:
+      required: true
+  - type: checkboxes
+    id: verification
+    attributes:
+      label: Submission checklist
+      options:
+        - label: I confirmed that this website is included in the Awesome Weird Web repo.
+          required: true
+        - label: I have copied the exact values for this website from the README.md.
+          required: true
+        - label: I have tested the website using [this tool](https://monapdx.github.io/Frontend-Widgets/can-you-iframe-it.html) to verify that it loads in an iframe.
+          required: true
+        - label: I checked to be sure that this is not a duplicate entry.
+          required: true
