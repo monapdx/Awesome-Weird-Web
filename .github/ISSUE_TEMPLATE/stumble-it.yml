@@ -1,4 +1,4 @@
-name: Stumble It!
+name: 🔎 Stumble It!
 description: Nominate an existing Awesome Weird Web entry for the Stumble browser.
 body:
   - type: input
