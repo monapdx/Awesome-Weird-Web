@@ -191,8 +191,8 @@
 - [Liberating Voices](https://www.publicsphereproject.org/patterns/) - A pattern language for designing communication and information systems around human needs.
 - [Tracery](https://tracery.io/) - A grammar-based language for generating text, stories, and other creative outputs.
 - [Dynamicland](https://dynamicland.org/) - A research project reimagining computing as a shared, physical, collaborative medium.
-
-
+- [Pattern Kitchen](https://pattern.kitchen/) - A curated collection of pattern languages spanning design, creativity, learning, software, and social organization.
+- [Patternverse](https://www.patternverse.org/library) - A searchable library of reusable patterns for thinking, creating, learning, and working.
 
 ## WTF?
 
