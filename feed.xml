@@ -6,6 +6,54 @@
     <description>New links from Awesome Weird Web.</description>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Awesome-Weird-Web/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Inform 7</title>
+      <link>https://ganelson.github.io/inform-website/</link>
+      <guid isPermaLink="true">https://ganelson.github.io/inform-website/</guid>
+      <description>A natural-language programming system for creating interactive fiction.</description>
+      <category>Systems</category>
+      <pubDate>Sat, 05 Dec 2026 06:09:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Pollen</title>
+      <link>https://docs.racket-lang.org/pollen/index.html</link>
+      <guid isPermaLink="true">https://docs.racket-lang.org/pollen/index.html</guid>
+      <description>A programmable publishing system that treats digital books as software.</description>
+      <category>Systems</category>
+      <pubDate>Sat, 05 Dec 2026 06:09:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>LOOPY</title>
+      <link>https://ncase.me/loopy/</link>
+      <guid isPermaLink="true">https://ncase.me/loopy/</guid>
+      <description>Draw and simulate systems to explore feedback loops and complex behavior.</description>
+      <category>Systems</category>
+      <pubDate>Sat, 05 Dec 2026 06:09:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Liberating Voices</title>
+      <link>https://www.publicsphereproject.org/patterns/</link>
+      <guid isPermaLink="true">https://www.publicsphereproject.org/patterns/</guid>
+      <description>A pattern language for designing communication and information systems around human needs.</description>
+      <category>Systems</category>
+      <pubDate>Sat, 05 Dec 2026 06:09:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tracery</title>
+      <link>https://tracery.io/</link>
+      <guid isPermaLink="true">https://tracery.io/</guid>
+      <description>A grammar-based language for generating text, stories, and other creative outputs.</description>
+      <category>Systems</category>
+      <pubDate>Sat, 05 Dec 2026 06:09:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Dynamicland</title>
+      <link>https://dynamicland.org/</link>
+      <guid isPermaLink="true">https://dynamicland.org/</guid>
+      <description>A research project reimagining computing as a shared, physical, collaborative medium.</description>
+      <category>Systems</category>
+      <pubDate>Sat, 05 Dec 2026 06:09:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Reading Machines</title>
       <link>https://tdingsun.github.io/reading-machines/</link>
       <guid isPermaLink="true">https://tdingsun.github.io/reading-machines/</guid>
