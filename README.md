@@ -80,6 +80,34 @@
 - [Sparks](https://tools.aftertheflood.com/sparks/) - An OpenType font that turns number sequences into tiny inline charts.
 - [SpectroTrace](https://www.spectrotrace.org/) - Convert an image into audio that reveals the original picture in a spectrogram.
 - [Vitro Databend](https://www.vitromedialab.com/suite/vitro-databend/) - Glitch images by running them through your browser’s audio engine.
+- [Vibeary](https://vibing.inc/library/c/community-finds/design-tooling) - A community-curated collection of design tools.
+- [WeirdKit](https://www.weirdkit.com/) - A directory of unconventional creative tools.
+- [Uncommon Web](https://webdev.teknium.io/) - A collection of unusual web development resources.
+- [Monster Mash](https://monstermash.zone/) - Turn flat drawings into animated 3D characters.
+- [Gridzzly](https://gridzzly.com/) - Generate custom printable grid paper.
+- [Scribble Audio](https://scribble.audio/) - Explore sound through drawing and gestures.
+- [BeepBox](https://www.beepbox.co/) - Compose chiptune music and share it through URLs.
+- [Engine.lol](https://engine.lol/) - Create explorable collage-based game worlds.
+- [Flag Designer](https://scrontch.eu/flags/#d=2&c1=7&c2=4&c3=7&o=10&c4=1&s=12&c5=0) - Design flags from configurable shapes and colors.
+- [Azgaar’s Fantasy Map Generator](https://azgaar.github.io/Fantasy-Map-Generator/) - Generate fictional worlds with geography, cultures, and political borders.
+- [Vulgarlang](https://www.vulgarlang.com/) - Generate constructed languages with vocabulary and grammar.
+- [Modern Poetics](https://www.modernpoetics.com/generator3.html) - An experimental poetry generator.
+- [Cut-Up Studio](https://cutup.studio/) - Rearrange text through cut-up techniques.
+- [Applied Poetics](https://appliedpoetics.org/) - Explore computational and constrained writing.
+- [Layoutit Terra](https://terra.layoutit.com/) - Generate terrain using CSS grids.
+- [Broider](https://maxbittker.github.io/broider/) - Draw pixel-art borders and export CSS.
+- [Antlii](https://antlii.work/) - Experimental graphic design tools.
+- [Tooooools](https://www.tooooools.app/) - Apply experimental graphic effects to images.
+- [Book of Shapes](https://bookofshapes.com/) - Explore and generate geometric compositions.
+- [lvllvl](https://lvllvl.com/) - Create retro computer graphics and character sets.
+- [Textmode Art](https://create.textmode.art/) - Draw using text characters instead of pixels.
+- [Tuesday JS](https://kirilllive.github.io/tuesday-js/#en) - A visual editor for creating visual novels.
+- [Stash](https://stash.cool/) - A curated collection of creative resources.
+- [GeoPatternLab](https://geopatternlab.com/) - Explore geometric patterns and tessellations.
+- [FontStruct](https://fontstruct.com/) - Build typefaces from geometric building blocks.
+- [Étienne Mineur’s Tools](https://etienne.design/tools/en/) - A collection of experimental creative tools.
+- [Draw.Audio](https://draw.audio/) - Explore musical composition through drawing.
+- [Doodad](https://doodad.dev/) - A collection of pattern, texture, and graphic generators.
 
 ## Blogs & Magazines
 
@@ -157,6 +185,8 @@
 - [2023 r/place Atlas](https://2023.place-atlas.stefanocoding.me/#//0/0/1) - Explore an annotated map of the artwork on Reddit’s 2023 collaborative pixel canvas.
 - [OpenGeofiction](https://opengeofiction.net/#map=2/0.0/0.0) - Explore a fictional planet mapped collaboratively using OpenStreetMap software.
 - [Draw Your Own Straight Line on the Globe](https://science.coru.cc/en/draw-your-own-straight-line-on-the-globe/) - Pick a starting point and heading to see how far you can sail or walk without turning.
+- [Patatap](https://patatap.com/) - Turn keyboard input into audiovisual compositions.
+- [Sliderland](https://sliderland.blinry.org/) - Create animations from HTML sliders.
 
 ## Systems
 
@@ -193,6 +223,8 @@
 - [Dynamicland](https://dynamicland.org/) - A research project reimagining computing as a shared, physical, collaborative medium.
 - [Pattern Kitchen](https://pattern.kitchen/) - A curated collection of pattern languages spanning design, creativity, learning, software, and social organization.
 - [Patternverse](https://www.patternverse.org/library) - A searchable library of reusable patterns for thinking, creating, learning, and working.
+- [Hydra](https://hydra.ojack.xyz/?sketch_id=example_18) - A live-coding system for generative video synthesis.
+- [Sonic Pi](https://sonic-pi.net/index.html) - Compose and perform music through code.
 
 ## WTF?
 
