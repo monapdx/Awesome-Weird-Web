@@ -6,6 +6,262 @@
     <description>New links from Awesome Weird Web.</description>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Awesome-Weird-Web/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Vibeary</title>
+      <link>https://vibing.inc/library/c/community-finds/design-tooling</link>
+      <guid isPermaLink="true">https://vibing.inc/library/c/community-finds/design-tooling</guid>
+      <description>A community-curated collection of design tools.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>WeirdKit</title>
+      <link>https://www.weirdkit.com/</link>
+      <guid isPermaLink="true">https://www.weirdkit.com/</guid>
+      <description>A directory of unconventional creative tools.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Uncommon Web</title>
+      <link>https://webdev.teknium.io/</link>
+      <guid isPermaLink="true">https://webdev.teknium.io/</guid>
+      <description>A collection of unusual web development resources.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Monster Mash</title>
+      <link>https://monstermash.zone/</link>
+      <guid isPermaLink="true">https://monstermash.zone/</guid>
+      <description>Turn flat drawings into animated 3D characters.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Gridzzly</title>
+      <link>https://gridzzly.com/</link>
+      <guid isPermaLink="true">https://gridzzly.com/</guid>
+      <description>Generate custom printable grid paper.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Scribble Audio</title>
+      <link>https://scribble.audio/</link>
+      <guid isPermaLink="true">https://scribble.audio/</guid>
+      <description>Explore sound through drawing and gestures.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>BeepBox</title>
+      <link>https://www.beepbox.co/</link>
+      <guid isPermaLink="true">https://www.beepbox.co/</guid>
+      <description>Compose chiptune music and share it through URLs.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Engine.lol</title>
+      <link>https://engine.lol/</link>
+      <guid isPermaLink="true">https://engine.lol/</guid>
+      <description>Create explorable collage-based game worlds.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Flag Designer</title>
+      <link>https://scrontch.eu/flags/#d=2&amp;c1=7&amp;c2=4&amp;c3=7&amp;o=10&amp;c4=1&amp;s=12&amp;c5=0</link>
+      <guid isPermaLink="true">https://scrontch.eu/flags/#d=2&amp;c1=7&amp;c2=4&amp;c3=7&amp;o=10&amp;c4=1&amp;s=12&amp;c5=0</guid>
+      <description>Design flags from configurable shapes and colors.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Azgaar’s Fantasy Map Generator</title>
+      <link>https://azgaar.github.io/Fantasy-Map-Generator/</link>
+      <guid isPermaLink="true">https://azgaar.github.io/Fantasy-Map-Generator/</guid>
+      <description>Generate fictional worlds with geography, cultures, and political borders.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Vulgarlang</title>
+      <link>https://www.vulgarlang.com/</link>
+      <guid isPermaLink="true">https://www.vulgarlang.com/</guid>
+      <description>Generate constructed languages with vocabulary and grammar.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Modern Poetics</title>
+      <link>https://www.modernpoetics.com/generator3.html</link>
+      <guid isPermaLink="true">https://www.modernpoetics.com/generator3.html</guid>
+      <description>An experimental poetry generator.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Cut-Up Studio</title>
+      <link>https://cutup.studio/</link>
+      <guid isPermaLink="true">https://cutup.studio/</guid>
+      <description>Rearrange text through cut-up techniques.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Applied Poetics</title>
+      <link>https://appliedpoetics.org/</link>
+      <guid isPermaLink="true">https://appliedpoetics.org/</guid>
+      <description>Explore computational and constrained writing.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Layoutit Terra</title>
+      <link>https://terra.layoutit.com/</link>
+      <guid isPermaLink="true">https://terra.layoutit.com/</guid>
+      <description>Generate terrain using CSS grids.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Broider</title>
+      <link>https://maxbittker.github.io/broider/</link>
+      <guid isPermaLink="true">https://maxbittker.github.io/broider/</guid>
+      <description>Draw pixel-art borders and export CSS.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Antlii</title>
+      <link>https://antlii.work/</link>
+      <guid isPermaLink="true">https://antlii.work/</guid>
+      <description>Experimental graphic design tools.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tooooools</title>
+      <link>https://www.tooooools.app/</link>
+      <guid isPermaLink="true">https://www.tooooools.app/</guid>
+      <description>Apply experimental graphic effects to images.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Book of Shapes</title>
+      <link>https://bookofshapes.com/</link>
+      <guid isPermaLink="true">https://bookofshapes.com/</guid>
+      <description>Explore and generate geometric compositions.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>lvllvl</title>
+      <link>https://lvllvl.com/</link>
+      <guid isPermaLink="true">https://lvllvl.com/</guid>
+      <description>Create retro computer graphics and character sets.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Textmode Art</title>
+      <link>https://create.textmode.art/</link>
+      <guid isPermaLink="true">https://create.textmode.art/</guid>
+      <description>Draw using text characters instead of pixels.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tuesday JS</title>
+      <link>https://kirilllive.github.io/tuesday-js/#en</link>
+      <guid isPermaLink="true">https://kirilllive.github.io/tuesday-js/#en</guid>
+      <description>A visual editor for creating visual novels.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Stash</title>
+      <link>https://stash.cool/</link>
+      <guid isPermaLink="true">https://stash.cool/</guid>
+      <description>A curated collection of creative resources.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>GeoPatternLab</title>
+      <link>https://geopatternlab.com/</link>
+      <guid isPermaLink="true">https://geopatternlab.com/</guid>
+      <description>Explore geometric patterns and tessellations.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>FontStruct</title>
+      <link>https://fontstruct.com/</link>
+      <guid isPermaLink="true">https://fontstruct.com/</guid>
+      <description>Build typefaces from geometric building blocks.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Étienne Mineur’s Tools</title>
+      <link>https://etienne.design/tools/en/</link>
+      <guid isPermaLink="true">https://etienne.design/tools/en/</guid>
+      <description>A collection of experimental creative tools.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Draw.Audio</title>
+      <link>https://draw.audio/</link>
+      <guid isPermaLink="true">https://draw.audio/</guid>
+      <description>Explore musical composition through drawing.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Doodad</title>
+      <link>https://doodad.dev/</link>
+      <guid isPermaLink="true">https://doodad.dev/</guid>
+      <description>A collection of pattern, texture, and graphic generators.</description>
+      <category>Tools</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Patatap</title>
+      <link>https://patatap.com/</link>
+      <guid isPermaLink="true">https://patatap.com/</guid>
+      <description>Turn keyboard input into audiovisual compositions.</description>
+      <category>Experimental</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Sliderland</title>
+      <link>https://sliderland.blinry.org/</link>
+      <guid isPermaLink="true">https://sliderland.blinry.org/</guid>
+      <description>Create animations from HTML sliders.</description>
+      <category>Experimental</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Hydra</title>
+      <link>https://hydra.ojack.xyz/?sketch_id=example_18</link>
+      <guid isPermaLink="true">https://hydra.ojack.xyz/?sketch_id=example_18</guid>
+      <description>A live-coding system for generative video synthesis.</description>
+      <category>Systems</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Sonic Pi</title>
+      <link>https://sonic-pi.net/index.html</link>
+      <guid isPermaLink="true">https://sonic-pi.net/index.html</guid>
+      <description>Compose and perform music through code.</description>
+      <category>Systems</category>
+      <pubDate>Sat, 05 Dec 2026 13:34:45 GMT</pubDate>
+    </item>
+    <item>
       <title>Pattern Kitchen</title>
       <link>https://pattern.kitchen/</link>
       <guid isPermaLink="true">https://pattern.kitchen/</guid>
