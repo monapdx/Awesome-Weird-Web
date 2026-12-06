@@ -8,6 +8,8 @@
 
 ## Communities
 
+- [Minus](https://minus.social/) - A finite social network allowing only 100 posts per lifetime.
+- [Happy Net Box](https://happynetbox.com/) - Experimental social networking using the old Finger internet protocol.
 - [Ichi](https://ichi.city/) - A small-web home for making a personal presence online.
 - [Midnight Pub](https://midnight.pub/) - A virtual pub for writing and conversation.
 - [Special Fish](https://special.fish/garden) - Personal logs, links, and quiet exploration through an unusual social space.
@@ -227,6 +229,8 @@
 
 ## WTF?
 
+- [Systemspace Compendium](https://classic.systemspace.network/dataverses/Compendium/) - An unusual archive of Systemspace's esoteric digital mythology.
+- [Sentimental Corporation](https://sentimentalcorp.org/) - Unsettling, surreal multimedia web art and disturbing audiovisual experiments.
 - [Hacker Typer](https://hackertyper.net/) - Type nonsense and watch it turn into convincing-looking hacker code.
 - [Superbad](https://superbad.com/) - A strange, nonlinear world of web art and unexpected navigation.
 - [Objection.lol](https://objection.lol/) - Stage your own absurd courtroom exchanges.
