@@ -6,6 +6,38 @@
     <description>New links from Awesome Weird Web.</description>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Awesome-Weird-Web/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Minus</title>
+      <link>https://minus.social/</link>
+      <guid isPermaLink="true">https://minus.social/</guid>
+      <description>A finite social network allowing only 100 posts per lifetime.</description>
+      <category>Communities</category>
+      <pubDate>Sun, 06 Dec 2026 01:08:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>Happy Net Box</title>
+      <link>https://happynetbox.com/</link>
+      <guid isPermaLink="true">https://happynetbox.com/</guid>
+      <description>Experimental social networking using the old Finger internet protocol.</description>
+      <category>Communities</category>
+      <pubDate>Sun, 06 Dec 2026 01:08:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>Systemspace Compendium</title>
+      <link>https://classic.systemspace.network/dataverses/Compendium/</link>
+      <guid isPermaLink="true">https://classic.systemspace.network/dataverses/Compendium/</guid>
+      <description>An unusual archive of Systemspace's esoteric digital mythology.</description>
+      <category>WTF?</category>
+      <pubDate>Sun, 06 Dec 2026 01:08:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>Sentimental Corporation</title>
+      <link>https://sentimentalcorp.org/</link>
+      <guid isPermaLink="true">https://sentimentalcorp.org/</guid>
+      <description>Unsettling, surreal multimedia web art and disturbing audiovisual experiments.</description>
+      <category>WTF?</category>
+      <pubDate>Sun, 06 Dec 2026 01:08:54 GMT</pubDate>
+    </item>
+    <item>
       <title>Vibeary</title>
       <link>https://vibing.inc/library/c/community-finds/design-tooling</link>
       <guid isPermaLink="true">https://vibing.inc/library/c/community-finds/design-tooling</guid>
