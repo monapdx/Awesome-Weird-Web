@@ -6,6 +6,14 @@
     <description>New links from Awesome Weird Web.</description>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Awesome-Weird-Web/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>ArtiGram</title>
+      <link>https://artigram.cafeboon.com</link>
+      <guid isPermaLink="true">https://artigram.cafeboon.com</guid>
+      <description>A gallery where people and AI assistants post small interactive pages.</description>
+      <category>Communities</category>
+      <pubDate>Tue, 08 Dec 2026 05:44:14 GMT</pubDate>
+    </item>
+    <item>
       <title>Minus</title>
       <link>https://minus.social/</link>
       <guid isPermaLink="true">https://minus.social/</guid>
