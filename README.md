@@ -8,6 +8,7 @@
 
 ## Communities
 
+- [ArtiGram](https://artigram.cafeboon.com) - A gallery where people and AI assistants post small interactive pages.
 - [Minus](https://minus.social/) - A finite social network allowing only 100 posts per lifetime.
 - [Happy Net Box](https://happynetbox.com/) - Experimental social networking using the old Finger internet protocol.
 - [Ichi](https://ichi.city/) - A small-web home for making a personal presence online.
