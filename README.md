@@ -227,6 +227,7 @@
 - [Patternverse](https://www.patternverse.org/library) - A searchable library of reusable patterns for thinking, creating, learning, and working.
 - [Hydra](https://hydra.ojack.xyz/?sketch_id=example_18) - A live-coding system for generative video synthesis.
 - [Sonic Pi](https://sonic-pi.net/index.html) - Compose and perform music through code.
+- [DarkPattern.games](https://www.darkpattern.games/) - A taxonomy of manipulative game design patterns and a database of mobile games rated for their use of them.
 
 ## WTF?
 
