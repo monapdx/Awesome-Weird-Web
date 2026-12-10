@@ -6,6 +6,14 @@
     <description>New links from Awesome Weird Web.</description>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Awesome-Weird-Web/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>DarkPattern.games</title>
+      <link>https://www.darkpattern.games/</link>
+      <guid isPermaLink="true">https://www.darkpattern.games/</guid>
+      <description>A taxonomy of manipulative game design patterns and a database of mobile games rated for their use of them.</description>
+      <category>Systems</category>
+      <pubDate>Thu, 10 Dec 2026 09:48:05 GMT</pubDate>
+    </item>
+    <item>
       <title>ArtiGram</title>
       <link>https://artigram.cafeboon.com</link>
       <guid isPermaLink="true">https://artigram.cafeboon.com</guid>
