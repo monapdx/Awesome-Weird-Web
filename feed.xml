@@ -6,6 +6,46 @@
     <description>New links from Awesome Weird Web.</description>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Awesome-Weird-Web/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Full Moon Births</title>
+      <link>https://sternzeichenrechner.de/daten/vollmond-geburten</link>
+      <guid isPermaLink="true">https://sternzeichenrechner.de/daten/vollmond-geburten</guid>
+      <description>A German-language data analysis testing whether lunar phases affect birth rates.</description>
+      <category>Experimental</category>
+      <pubDate>Mon, 21 Dec 2026 13:47:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Klakk Keyboard Sound Demo</title>
+      <link>https://tryklakk.com/en/#demo</link>
+      <guid isPermaLink="true">https://tryklakk.com/en/#demo</guid>
+      <description>Try different mechanical keyboard sounds as you type in a browser demo.</description>
+      <category>Experimental</category>
+      <pubDate>Mon, 21 Dec 2026 13:47:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bridge Stress Test</title>
+      <link>https://antgames.ai/play/bridge-stress-test/</link>
+      <guid isPermaLink="true">https://antgames.ai/play/bridge-stress-test/</guid>
+      <description>Build railway bridges and visualize how their structures respond to stress.</description>
+      <category>Experimental</category>
+      <pubDate>Mon, 21 Dec 2026 13:47:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Scarecrow Smasher</title>
+      <link>https://antgames.ai/play/scarecrow-smasher/</link>
+      <guid isPermaLink="true">https://antgames.ai/play/scarecrow-smasher/</guid>
+      <description>A browser game where movement swings an iron ball into waves of scarecrows.</description>
+      <category>Experimental</category>
+      <pubDate>Mon, 21 Dec 2026 13:47:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Star Against the Dark</title>
+      <link>https://antgames.ai/play/star-against-the-dark/</link>
+      <guid isPermaLink="true">https://antgames.ai/play/star-against-the-dark/</guid>
+      <description>A space survival game where orbiting planets become your weapons.</description>
+      <category>Experimental</category>
+      <pubDate>Mon, 21 Dec 2026 13:47:45 GMT</pubDate>
+    </item>
+    <item>
       <title>Capsule 2027</title>
       <link>https://viral-capsule-b057.pages.dev</link>
       <guid isPermaLink="true">https://viral-capsule-b057.pages.dev</guid>
