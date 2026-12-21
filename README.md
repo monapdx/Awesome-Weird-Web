@@ -192,6 +192,11 @@
 - [Draw Your Own Straight Line on the Globe](https://science.coru.cc/en/draw-your-own-straight-line-on-the-globe/) - Pick a starting point and heading to see how far you can sail or walk without turning.
 - [Patatap](https://patatap.com/) - Turn keyboard input into audiovisual compositions.
 - [Sliderland](https://sliderland.blinry.org/) - Create animations from HTML sliders.
+- [Full Moon Births](https://sternzeichenrechner.de/daten/vollmond-geburten) - A German-language data analysis testing whether lunar phases affect birth rates.
+- [Klakk Keyboard Sound Demo](https://tryklakk.com/en/#demo) - Try different mechanical keyboard sounds as you type in a browser demo.
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) - Build railway bridges and visualize how their structures respond to stress.
+- [Scarecrow Smasher](https://antgames.ai/play/scarecrow-smasher/) - A browser game where movement swings an iron ball into waves of scarecrows.
+- [Star Against the Dark](https://antgames.ai/play/star-against-the-dark/) - A space survival game where orbiting planets become your weapons.
 
 ## Systems
 
