@@ -112,6 +112,7 @@
 - [Étienne Mineur’s Tools](https://etienne.design/tools/en/) - A collection of experimental creative tools.
 - [Draw.Audio](https://draw.audio/) - Explore musical composition through drawing.
 - [Doodad](https://doodad.dev/) - A collection of pattern, texture, and graphic generators.
+- [Capsule 2027](https://viral-capsule-b057.pages.dev) - Free New Year capsule: 12 month doors open at 2027-01-01T00:00:00Z.
 
 ## Blogs & Magazines
 
