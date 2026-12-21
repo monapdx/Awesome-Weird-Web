@@ -6,6 +6,14 @@
     <description>New links from Awesome Weird Web.</description>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Awesome-Weird-Web/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Capsule 2027</title>
+      <link>https://viral-capsule-b057.pages.dev</link>
+      <guid isPermaLink="true">https://viral-capsule-b057.pages.dev</guid>
+      <description>Free New Year capsule: 12 month doors open at 2027-01-01T00:00:00Z.</description>
+      <category>Tools</category>
+      <pubDate>Mon, 21 Dec 2026 13:47:12 GMT</pubDate>
+    </item>
+    <item>
       <title>Sablet</title>
       <link>https://sablet.xn--udsye.art/</link>
       <guid isPermaLink="true">https://sablet.xn--udsye.art/</guid>
