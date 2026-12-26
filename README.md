@@ -197,8 +197,8 @@
 - [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) - Build railway bridges and visualize how their structures respond to stress.
 - [Scarecrow Smasher](https://antgames.ai/play/scarecrow-smasher/) - A browser game where movement swings an iron ball into waves of scarecrows.
 - [Star Against the Dark](https://antgames.ai/play/star-against-the-dark/) - A space survival game where orbiting planets become your weapons.
-- **[Bopbop](https://www.bopbop.toys/)** - Scrub rugs, pop bubbles, and crack eggs just for the sounds.
-- **[WebGPU Storm Clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/)** - Pause a WebGPU storm and inspect the shaders behind the lightning.
+- [Bopbop](https://www.bopbop.toys/) - Scrub rugs, pop bubbles, and crack eggs just for the sounds.
+- [WebGPU Storm Clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/) - Pause a WebGPU storm and inspect the shaders behind the lightning.
 
 ## Systems
 
