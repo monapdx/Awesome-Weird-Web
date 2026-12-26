@@ -6,6 +6,22 @@
     <description>New links from Awesome Weird Web.</description>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Awesome-Weird-Web/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Bopbop</title>
+      <link>https://www.bopbop.toys/</link>
+      <guid isPermaLink="true">https://www.bopbop.toys/</guid>
+      <description>Scrub rugs, pop bubbles, and crack eggs just for the sounds.</description>
+      <category>Experimental</category>
+      <pubDate>Sat, 26 Dec 2026 20:27:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>WebGPU Storm Clouds</title>
+      <link>https://anriku-ventures.github.io/webgpu-storm-clouds/</link>
+      <guid isPermaLink="true">https://anriku-ventures.github.io/webgpu-storm-clouds/</guid>
+      <description>Pause a WebGPU storm and inspect the shaders behind the lightning.</description>
+      <category>Experimental</category>
+      <pubDate>Sat, 26 Dec 2026 20:27:53 GMT</pubDate>
+    </item>
+    <item>
       <title>Full Moon Births</title>
       <link>https://sternzeichenrechner.de/daten/vollmond-geburten</link>
       <guid isPermaLink="true">https://sternzeichenrechner.de/daten/vollmond-geburten</guid>
