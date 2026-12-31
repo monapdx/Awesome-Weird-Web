@@ -73,6 +73,7 @@
 - [Startpage Emporium](https://startpages.github.io/) - A searchable gallery of custom browser start pages.
 - [The Old Net](https://theoldnet.com/) - A project for browsing archived websites on vintage and modern computers.
 - [LiveCanvas](https://livecanvas.lvl99.com/) - Draw with friends in real time on a shared browser canvas.
+- [Birthday Countdown](https://birthdaycountdown.me/virtual-birthday-cake) - Friends add wishes as candles. Blow them out to read them.
 - [Fraidycat](https://fraidyc.at/) - Follow people across blogs, social sites, and other corners of the web in one place.
 - [Videogrep](https://lav.io/projects/videogrep/) - Make supercuts by searching video transcripts and stitching matching clips together.
 - [Tangle](https://worrydream.com/Tangle/) - A JavaScript library for writing explanations with values readers can change directly in the text.
